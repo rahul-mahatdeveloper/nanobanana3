@@ -1,0 +1,5 @@
+{
+  "name": "AI Professional Portrait Studio",
+  "description": "An AI-powered application that transforms your portraits into professional photos. It allows you to change clothing and backgrounds while preserving your exact facial features and skin texture for a 100% realistic, DSLR-quality result.",
+  "requestFramePermissions": []
+}
